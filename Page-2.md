@@ -1,1 +1,1 @@
-Photo:
+Photo:![](https://static.wikia.nocookie.net/castlevania/images/2/29/Chronicles_-_Simon_Belmont_-_01.jpg/revision/latest?cb=20150128205310)
