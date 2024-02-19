@@ -1,1 +1,1 @@
-Photo:<img "https://github.com/Balar05/Vampire_Killer/assets/160219521/07f7a787-3a90-44e4-a02a-43f11e770ee5" width="200" height="400" />
+Photo:<img src="https://camo.githubusercontent.com/..." data-canonical-src="https://gyazo.com/eb5c5741b6a9a16c692170a41a49c858.png" width="200" height="400" />
