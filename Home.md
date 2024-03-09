@@ -13,13 +13,13 @@ The main goal of the game is to defeat Dracula and bring peace again to Transylv
 
 ## Team Members
 
-Arnau Balasch
-* Responsibility
-* [Balar05](https://github.com/Balar05)
-
 Haosheng Li
 * Responsibility
 * [HaosLii](https://github.com/HaosLii)
+
+Arnau Balasch
+* Responsibility
+* [Balar05](https://github.com/Balar05)
 
 ## Team Photo
 ![Team Photo](https://github.com/Balar05/Vampire_Killer/assets/160216430/b3e01e5a-d34a-4e3b-8247-ccb6832a2fe1)
