@@ -32,7 +32,3 @@ Haosheng Li
 5. [Audio](https://github.com/Balar05/Vampire_Killer/wiki/5.-Audio)
 6. [Art](https://github.com/Balar05/Vampire_Killer/wiki/6.-Art)
 7. [References](https://github.com/Balar05/Vampire_Killer/wiki/7.-References)
-
-
-""Incloure més tard""
-We don't own any of the information or images of this wiki. Vampire Killer and all of the content used for the wiki is property of Konami. Every piece of content is used and can be used by anyone for non-commercial projects.
