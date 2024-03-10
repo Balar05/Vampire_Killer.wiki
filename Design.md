@@ -49,7 +49,7 @@ It was said that the count’s forces enhance every resurrection, yet Simon held
 
 ### Stage 0
 
-#### First screen
+#### Part 1
 
 * Difficulty: 0
 * Items: None
@@ -61,7 +61,7 @@ It was said that the count’s forces enhance every resurrection, yet Simon held
 
 ![L0_P1](https://github.com/Balar05/Vampire_Killer/assets/160216430/e2d08a80-df26-4cc5-9bbd-28e0689127cb)
 
-#### Second screen
+#### Part 2
 
 * Difficulty: 0
 * Items: None
@@ -73,7 +73,7 @@ It was said that the count’s forces enhance every resurrection, yet Simon held
 
 ![L0_P2](https://github.com/Balar05/Vampire_Killer/assets/160216430/fd67087d-5aba-4fd2-81f1-dda84fae0bcd)
 
-#### Third screen
+#### Part 3
 
 * Difficulty: 0
 * Items: 1 morningstar
@@ -85,11 +85,104 @@ It was said that the count’s forces enhance every resurrection, yet Simon held
 
 ![L0_P3](https://github.com/Balar05/Vampire_Killer/assets/160216430/af0461e3-9073-47aa-9e88-388b63cf5493)
 
-### Stage 1
+### Stage 1: Level 1
 
-#### Level 1
+#### Part 1
 
-[Imatge]
+* Difficulty: 1
+* Items: A blue ring inside the first candle
+* Power-ups: 1 heart inside the second candle
+* Enemies: Zombies (2 at a time)
+* Scenery: 2 hittable candles
+* Events and actions that fire them: Being close to one part of the screen spawns zombies on the opposite side.
+* Collision layout:
+
+![L1_P1](https://github.com/Balar05/Vampire_Killer/assets/160216430/bb30e91d-9786-4983-99c9-9926710035df)
+
+#### Part 2
+
+Difficulty: 2
+* Items: A white cross inside the second candle, a blue ring inside the third candle
+* Power-ups: 1 heart inside the first candle, 1 heart inside the fourth candle
+* Enemies: Zombies (2 at a time)
+* Scenery: 4 hittable candles
+* Events and actions that fire them: Being close to one part of the screen spawns zombies on the opposite side.
+* Collision layout:
+
+![L1_P2](https://github.com/Balar05/Vampire_Killer/assets/160216430/e4499c24-9952-4e4a-bddc-9712a2e42910)
+
+#### Part 3
+
+* Difficulty: 1
+* Items: 1 key, 1 white key (hidden behind the wall of the treasure chest, the wall must be hitted)
+* Power-ups: 3 hearts, 3 candles
+* Enemies: 1 black leopard
+* Scenery: 3 hittable candles, 1 chest (big heart)
+* Events and actions that fire them: Getting closer to the black leopard triggers him and jumps to attack.
+* Collision layout:
+
+![L1_P3](https://github.com/Balar05/Vampire_Killer/assets/160216430/8224636a-46a7-49c6-9167-9709c9cb81b2)
+
+#### Part 4
+
+* Difficulty: 1
+* Items: 1 Morningstar in the third candle, 
+* Power-ups: 2 hearts in the first and second candles and a big heart on the third candle.
+* Enemies: 1 black leopard
+* Scenery: 4 hittable candles, 1 chest (?)
+* Events and actions that fire them: Getting closer to the black leopard triggers him and jumps to attack.
+* Collision layout:
+
+![L1_P4](https://github.com/Balar05/Vampire_Killer/assets/160216430/6671166f-e6be-4a81-ae02-5cd55203e1da)
+
+#### Part 5
+
+* Difficulty: 1
+* Items: 1 key, 1 morningstar (third candle), 1 wings (chest)
+* Power-ups: big heart first candle, heart second candle
+* Enemies: 1 black leopard
+* NPC: Old Crone (hidden behind the hittable wall near the second candle)
+* Scenery: 2 hittable candles, 1 zone gate
+* Events and actions that fire them: Getting closer to the black leopard triggers him and jumps to attack.
+* Collision layout:
+
+![L1_P5](https://github.com/Balar05/Vampire_Killer/assets/160216430/016f5e5b-ffa6-4691-b642-46efd11e2a6d)
+
+#### Part 6
+
+* Difficulty: 1
+* Items: Black Bible (first candle)
+* Power-ups: 1 heart (second candle)
+* Enemies: Zombies (2 at a time)
+* Scenery: 2 hittable candles
+* Events and actions that fire them:  Being close to one part of the screen spawns zombies on the opposite side.
+* Collision layout:
+
+![L1_P6](https://github.com/Balar05/Vampire_Killer/assets/160216430/8f1b8b09-be07-400e-93e4-49f252393ce1)
+
+#### Part 7
+
+* Difficulty: 2
+* Items: 1 key, 1 boots(first chest), 1 shield (second chest)
+* Power-ups: 1 heart (second candle) 1 heart (5fth candle, next to the second chest)
+* Enemies: Bats (1 at a time)
+* Scenery: 5 hittable candles, 2 chests
+* Events and actions that fire them:  Being close to one part of the screen spawns zombies on the opposite side.
+* Collision layout:
+
+![L1_P7](https://github.com/Balar05/Vampire_Killer/assets/160216430/e3960544-0f59-4be9-bf58-83cd182a0ff8)
+
+#### Part 8
+
+* Difficulty: 1
+* Items: -
+* Power-ups: 1 heart (first candle, the one that is more up)
+* Enemies: Zombies (2 at a time)
+* Scenery: 2 hittable candles
+* Events and actions that fire them:  Being close to one part of the screen spawns zombies on the opposite side.
+* Collision layout:
+
+![L1_P8](https://github.com/Balar05/Vampire_Killer/assets/160216430/19cc61fb-ff26-4978-a580-64e5b3c9c4b5)
 
 ### First boss
 
