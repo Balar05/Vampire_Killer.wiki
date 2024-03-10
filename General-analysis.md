@@ -10,8 +10,10 @@ Similar games:
 ## Technical profile
 
 * CPU: Zilog Z80A of 3,58 MHz
+
 ![Zilog-Z80](https://github.com/Balar05/Vampire_Killer/assets/160216430/90358fa4-e84d-46ab-844f-409eb2b8c938)
 * GPU: Yamaha V9938
+
 ![Yamaha GPU](https://github.com/Balar05/Vampire_Killer/assets/160216430/317c242b-06d0-4129-98e2-0c22282a6262)
 * ROM: 48 KB
 * RAM: 128 KB
