@@ -14,7 +14,7 @@
 | ---------------- | :---: | :---: |
 | Fall | <img src="https://github.com/Balar05/Vampire_Killer/assets/160219521/b04bb4de-1827-4978-a9d9-0088f47adb6d" width=45% height=30%>|When the player falls from a high place, the sound is triggered. |
 | Block Breaking | <img src="https://github.com/Balar05/Vampire_Killer/assets/160219521/b207a19d-8b7e-4689-9773-7e3c7f1fca2c" width=30% height=30%> <img src="https://github.com/Balar05/Vampire_Killer/assets/160219521/12d63ce0-a8d9-402c-a2ba-926abf13d92b" width=30% height=30%>|When the player destroys a wall, the sound is triggered. |
-| Game Over | When the player dies and has no more lives left, the sound is triggered. |
+| Game Over | <img src="https://github.com/Balar05/Vampire_Killer/assets/160219521/53e5f58e-b962-46dd-bb27-de730dd9c07e" width=30% height=30%> <img src="https://github.com/Balar05/Vampire_Killer/assets/160219521/1459b7f5-253d-44a8-9a41-f2e4558e92dc" width=30% height=30%>| When the player dies and has no more lives left, the sound is triggered. |
 | Player Miss | When the player dies and still has lives remaining, the sound is triggered. |
 | Hit | When the player hits an enemy/object/candle, the sound is triggered. |
 | Key Obtained | When the player opens a chest, the sound is triggered. |
