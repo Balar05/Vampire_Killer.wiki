@@ -16,4 +16,4 @@ Then we will appear at Stage 0 and ready to start the game.
 
 Check the user interface sprite sheet [here](https://github.com/Balar05/Vampire_Killer/tree/main/Sprites/UI).
 
-> Go [up](https://github.com/Balar05/Vampire_Killer/wiki/User-interface).
+> Retrun [up](https://github.com/Balar05/Vampire_Killer/wiki/User-interface).
