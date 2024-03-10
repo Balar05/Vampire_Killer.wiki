@@ -1,4 +1,4 @@
-For obtaining audio and sound effects, we have relied on two main methods: the use of websites and direct recording from the game.
+For obtaining audio and sound effects, we have relied on **two main methods**: the use of websites and direct recording from the game.
 
 **Websites**: There are numerous websites that offer a wide variety of audio and sound effects. These websites typically have a user-friendly interface that allows for quick and efficient searching and downloading of audio files.
 
