@@ -236,3 +236,5 @@ Difficulty: 2
 | Flying holy water right | Right arrow while jumping |
 | Pause| F1 | |
 | Show map (map required) | F2 |
+
+> Go [up](https://github.com/Balar05/Vampire_Killer/wiki/Design).
