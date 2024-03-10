@@ -59,3 +59,5 @@ Similar games:
 * Artist: F. Hayakawa
 * Composers: Kinuyo Yamashita, Satoe Terashima
 * Release date (Japan): 30/10/1986
+
+> Return [up](https://github.com/Balar05/Vampire_Killer/wiki/General-analysis).
