@@ -8,3 +8,7 @@
 | Level 1 - Boss  | [Poison Mind](https://github.com/Balar05/Vampire_Killer/blob/main/Audio/Level%201/Poison%20Mind%20-%20Level%201%20Boss.ogg)  | <img src="https://github.com/Balar05/Vampire_Killer/assets/160219521/0ef80d6a-e2a0-4aec-b5a9-afbdda329d90" width=75% height=75%> |
 | Ending   | [Ending Theme](https://github.com/Balar05/Vampire_Killer/blob/main/Audio/Level%201/Ending.ogg)  | <img src="https://github.com/Balar05/Vampire_Killer/assets/160219521/51da92c7-d8f1-47c8-9e5c-9ef1b501138a" width=75% height=75%> |
 
+# List of sound effects
+
+| Sound Effect  | Enemie | Event that fire them |
+| ---------------- | ---------------- | :---: |
