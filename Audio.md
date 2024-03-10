@@ -22,11 +22,9 @@
 | Chest | <img src="https://github.com/Balar05/Vampire_Killer/assets/160219521/f64b2fea-e039-4843-bc86-0143786ace25" width=30% height=30%> | When the player opens a chest, the sound is triggered. |
 | Whipe | <img src="https://github.com/Balar05/Vampire_Killer/assets/160219521/3afc8bf5-0094-4901-a75c-4261efe74116" width=30% height=30%> | When the player attacks with the whip and misses, the sound is triggered. |
 | Got Damaged | <img src="https://github.com/Balar05/Vampire_Killer/assets/160219521/032f7a16-9414-4ec8-818e-81e14de6ae71" width=50% height=50%> | When the player takes damage, the sound is triggered. |
-| Trade(Not Found) | It activates when the player receives a trade offer from the merchant |
-| Trade Denied(Not Found) | It activates when you reject it or don't have enough hearts to trade with the merchant. |
-| Fish Man 1(Not Found) | When a fish man emerges from the water, the sound is triggered. |
-| Fish Man 2(Not Found) | When a fish man returns to the water, the sound is triggered. |
+| Trade(Not Found) | <img src="https://github.com/Balar05/Vampire_Killer/assets/160219521/9ae50d2f-9bbd-48e6-a90a-2cd99e855014" width=50% height=50%> | It activates when the player receives a trade offer from the merchant |
+| Trade Denied(Not Found) |  <img src="https://github.com/Balar05/Vampire_Killer/assets/160219521/9ae50d2f-9bbd-48e6-a90a-2cd99e855014" width=50% height=50%> | It activates when you reject it or don't have enough hearts to trade with the merchant. |
+| Fish Man 1(Not Found) | <img src="https://github.com/Balar05/Vampire_Killer/assets/160219521/59181795-2224-49f3-87f8-5695540b70f0" width=50% height=50%> | When a fish man emerges from the water, the sound is triggered. |
+| Fish Man 2(Not Found) | <img src="https://github.com/Balar05/Vampire_Killer/assets/160219521/59181795-2224-49f3-87f8-5695540b70f0" width=50% height=50%> | When a fish man returns to the water, the sound is triggered. |
 | Entering the Castle | It activates when the player enters the castle. |
 | Next Stage | It activates when the player opens the door to proceed to the next stage. |
-
-
