@@ -15,20 +15,20 @@ It was said that the count’s forces enhance every resurrection, yet Simon held
 
 | Sprite | Name | Description |
 | --- | --- | ---|
-| | Heart | Power up that increases in 1 your hearts. |
-| | Big heart | Power up that increases in 5 your hearts. |
-| | Money bag | Power up that increases your score by 200 points. |
-| | Morningstar | Whip power up. |
-| | Blue ring | Turns the player invincible for 3 seconds. |
-| | White cross | - |
-| | Key | Opens treasure chest. |
-| | Treasure chest | Contains an item. |
-| | White key | Opens an area door. |
-| | Black Bible | Decreases heart value with the Old Crone. |
-| | Boots | Wearer moves faster. |
-| | Shield | Increases defense. |
-| | Wings | Wearer jumps higher. |
-| | Crystal | Clears all enemies from stage. |
+|![](https://github.com/Balar05/Vampire_Killer/blob/main/Sprites/Items/Items%20separated/Stage%20Items/Small%20Heart.png)| Heart | Power up that increases in 1 your hearts. |
+|![](https://github.com/Balar05/Vampire_Killer/blob/main/Sprites/Items/Items%20separated/Stage%20Items/Big%20Heart.png)| Big heart | Power up that increases in 5 your hearts. |
+|![](https://github.com/Balar05/Vampire_Killer/blob/main/Sprites/Items/Items%20separated/Stage%20Items/White%20Money%20Bag.png)| Money bag | Power up that increases your score by 200 points. |
+|![](https://github.com/Balar05/Vampire_Killer/blob/main/Sprites/Items/Items%20separated/Primary%20Weapon%20Items/Morningstar%20Whip.png)| Morningstar | Whip power up. |
+|![](https://github.com/Balar05/Vampire_Killer/blob/main/Sprites/Items/Items%20separated/Passive%20Items/Invulnerability%20Ring.png)| Blue ring | Turns the player invincible for 3 seconds. |
+| ![](https://github.com/Balar05/Vampire_Killer/blob/main/Sprites/Items/Items%20separated/Stage%20Items/Silver%20Cross.png)| Silver cross | - |
+|![](https://github.com/Balar05/Vampire_Killer/blob/main/Sprites/Items/Items%20separated/Stage%20Items/Gold%20Key.png)| Key | Opens treasure chest. |
+|![](https://github.com/Balar05/Vampire_Killer/blob/main/Sprites/Items/Items%20separated/Stage%20Items/Item%20Chest.png)| Treasure chest | Contains an item. |
+|![](https://github.com/Balar05/Vampire_Killer/blob/main/Sprites/Items/Items%20separated/Stage%20Items/Silver%20Key.png)| Silver key | Opens an area door. |
+|![](https://github.com/Balar05/Vampire_Killer/blob/main/Sprites/Items/Items%20separated/Passive%20Items/Black%20Bible.png) | Black Bible | Decreases heart value with the Old Crone. |
+|![](https://github.com/Balar05/Vampire_Killer/blob/main/Sprites/Items/Items%20separated/Passive%20Items/Speed%20Boots.png)| Speed boots | Wearer moves faster. |
+|![](https://github.com/Balar05/Vampire_Killer/blob/main/Sprites/Items/Items%20separated/Passive%20Items/Shield%20A%20(Defense%20Shield).png)| Shield | Increases defense. |
+|![](https://github.com/Balar05/Vampire_Killer/blob/main/Sprites/Items/Items%20separated/Passive%20Items/Wings.png)| Wings | Wearer jumps higher. |
+|![](https://github.com/Balar05/Vampire_Killer/blob/main/Sprites/Items/Items%20separated/Stage%20Items/Boss%20Orb%201.png)| Crystal | Clears all enemies from stage. |
 
 ### Enemies and bosses
 
