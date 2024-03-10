@@ -13,10 +13,8 @@ It was said that the count’s forces enhance every resurrection, yet Simon held
 |----------------|---------------|
 | Move left | Left arrow |
 | Move right | Right arrow |
-| Go downstairs | Down arrow |
-| Go upstairs | Up arrow |
-| Go downstairs (lateral) | Left/right + down arrow |
-| Go upstairs (lateral) | Left/right + up arrow |
+| Go downstairs | Left/right + down arrow |
+| Go upstairs | Left/right + up arrow |
 | Crouch down | Down arrow |
 | Attack | Space |
 | Jump | Up arrow |
