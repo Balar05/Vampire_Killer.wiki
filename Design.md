@@ -9,6 +9,24 @@ It was said that the count’s forces enhance every resurrection, yet Simon held
 
 ## Gameplay
 
+The goal of the game is to go through all the six stages of the game, defeating a final boss in each stage. The player wields the Vampire Killer, a powerful whip, and it will destroy all the enemies that appear through the game. There is a key in each level which opens the door to the next one, and a key to open the boss room. We need to find those keys in order to advance in the game. Moreover, we can find different items and power-ups that will help us to get more powerful and have new abilities.
+
+### Difficulty
+
+The difficulty of the stages gets harder as you advance in the game. This is on purpose because the game is designed to get more difficult progressively. Besides, each enemy has a different behavior, so depending on the player skills, the difficulty can be higher or lower.
+
+### Movement
+
+We need to advance through the castle. In each stage, there is a cyclical map filled with platform and stairs, which we must climb in order to get to the next level. Besides, our character can jump and crouch, so we can get to higher platforms and squeeze to get to lower levels.
+
+### Attack
+
+Our main weapon is the whip named Vampire Killer. It is a melee weapon but has certain range, so we can hit enemies that are a little bit further.
+
+### Hit points, score and hearts
+
+We have a life bar that shows us how many hit points we have left. We also have the score, which increases when we kill enemies, or we collect money bags. Lastly, we have a number of hearts. These hearts allow us to trade with the Old Crone.
+
 > These are lists of all the items, power-ups, enemies and bosses that we will implement in the game.
 
 ### Items and power-ups
