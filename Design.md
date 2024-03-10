@@ -38,7 +38,7 @@ We have a life bar that shows us how many hit points we have left. We also have 
 |![](https://github.com/Balar05/Vampire_Killer/blob/main/Sprites/Items/Items%20separated/Stage%20Items/White%20Money%20Bag.png)| Money bag | Power up that increases your score by 200 points. |
 |![](https://github.com/Balar05/Vampire_Killer/blob/main/Sprites/Items/Items%20separated/Primary%20Weapon%20Items/Morningstar%20Whip.png)| Morningstar | Whip power up. |
 |![](https://github.com/Balar05/Vampire_Killer/blob/main/Sprites/Items/Items%20separated/Passive%20Items/Invulnerability%20Ring.png)| Blue ring | Turns the player invincible for 3 seconds. |
-| ![](https://github.com/Balar05/Vampire_Killer/blob/main/Sprites/Items/Items%20separated/Stage%20Items/Silver%20Cross.png)| Silver cross | - |
+| ![](https://github.com/Balar05/Vampire_Killer/blob/main/Sprites/Items/Items%20separated/Stage%20Items/Silver%20Cross.png)| Silver cross | Upon pickup, stops enemies from respawning for a set duration of time (Bats, Mermen, and Medusa Heads). Not limited to the current active screen. |
 |![](https://github.com/Balar05/Vampire_Killer/blob/main/Sprites/Items/Items%20separated/Stage%20Items/Gold%20Key.png)| Key | Opens treasure chest. |
 |![](https://github.com/Balar05/Vampire_Killer/blob/main/Sprites/Items/Items%20separated/Stage%20Items/Item%20Chest.png)| Treasure chest | Contains an item. |
 |![](https://github.com/Balar05/Vampire_Killer/blob/main/Sprites/Items/Items%20separated/Stage%20Items/Silver%20Key.png)| Silver key | Opens an area door. |
