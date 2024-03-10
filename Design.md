@@ -85,6 +85,8 @@ It was said that the count’s forces enhance every resurrection, yet Simon held
 
 ![L0_P3](https://github.com/Balar05/Vampire_Killer/assets/160216430/af0461e3-9073-47aa-9e88-388b63cf5493)
 
+![Sprite-0001](https://github.com/Balar05/Vampire_Killer/assets/160216430/786efab2-bc67-4417-8d46-44045b34d176)
+
 ### Stage 1: Level 1
 
 #### Part 1
@@ -184,9 +186,19 @@ Difficulty: 2
 
 ![L1_P8](https://github.com/Balar05/Vampire_Killer/assets/160216430/19cc61fb-ff26-4978-a580-64e5b3c9c4b5)
 
+![Sprite-0002](https://github.com/Balar05/Vampire_Killer/assets/160216430/9f1b6245-5db6-4990-b4c7-82a35e893561)
+
 ### First boss
 
-[Imatge]
+* Difficulty: 3
+* Items: Crystal
+* Powerups: 1 heart (second candle) 1 big heart (first candle)
+* Bosses: Phantom Vampire Bat
+* Scenery: 2 hittable candles
+* Events and actions that fire them: The Phantom Vampire Bat will throw fireballs and jum at the player following a sequential pattern and moving from one side of the room to the other.  
+* Collision layout:
+
+![Sprite-0003](https://github.com/Balar05/Vampire_Killer/assets/160216430/83432ee9-5156-4740-9fd0-4a03a34b4472)
 
 ## Controls
 
