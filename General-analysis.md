@@ -1,11 +1,34 @@
 ## Information
 
-Genre: Metroidvania.
+Genre: Metroidvania (platform combined with RPG).
 
 Similar games: 
-* Castlevania saga (specially Castlevania)
-* Ghouls ‘n Ghosts
-* Metroid (platform)
+* Castlevania:
+
+![castlevania-1](https://github.com/Balar05/Vampire_Killer/assets/160216430/6ce8692f-806e-4dfc-9866-4f1db4724568)
+
+> The first Castlevania video game, simply titled *Castlevania*, was released by Konami in Japan for the Family Computer Disk System (FDS) on September 26, 1986. It was later released for the Nintendo Entertainment System (NES) in North America and Europe in 1987.
+
+> In *Castlevania*, players assume the role of Simon Belmont, a vampire hunter from the Belmont family, on a quest to defeat Count Dracula and save Transylvania. The game is a side-scrolling action-platformer where players traverse through various levels within Dracula's castle, battling enemies such as zombies, bats, and other supernatural creatures using Simon's iconic whip, as well as sub-weapons like holy water and throwing axes.
+
+> *Castlevania* was praised for its challenging gameplay, tight controls, atmospheric music, and detailed sprite work. It laid the foundation for what would become one of Konami's most beloved and enduring video game franchises. The success of the original "Castlevania" game led to numerous sequels and spin-offs across multiple gaming platforms, as well as adaptations in other media such as animated series, comic books, and movies.
+
+* Ghouls ‘n Ghosts.
+
+> *Ghouls 'n Ghosts* is a classic action platformer video game developed by Capcom. It was first released as an arcade game in 1988 and later ported to various home gaming platforms.
+
+> In *Ghouls 'n Ghosts*, players take on the role of a knight named Arthur, who embarks on a quest to rescue Princess Prin Prin from the clutches of demons and other supernatural creatures. The game is known for its challenging gameplay, requiring precise platforming skills and quick reflexes to navigate through levels filled with enemies, traps, and environmental hazards.
+
+![ss_70fe999790d1b7e7eb2ca798dca8bd01b3029c8e 1920x1080](https://github.com/Balar05/Vampire_Killer/assets/160216430/515ca313-2c55-4cc4-8121-fc539f47b71e)
+
+* Metroid 
+
+> The first Metroid video game, simply titled *Metroid*, was developed by Nintendo Research & Development 1 and published by Nintendo. It was released for the Nintendo Entertainment System (NES) in Japan on August 6, 1986, and later in North America and Europe in 1987.
+
+> In *Metroid*, players take on the role of the bounty hunter Samus Aran, who is tasked with infiltrating the planet Zebes to stop the Space Pirates from exploiting the parasitic Metroid creatures for their nefarious purposes. The game is a side-scrolling action-adventure platformer, featuring exploration, combat, and puzzle-solving elements.
+
+![fceux-2-2-2_045](https://github.com/Balar05/Vampire_Killer/assets/160216430/38b37fb5-66f1-4411-a09d-203593ce6fb8)
+
 
 ## Technical profile
 
