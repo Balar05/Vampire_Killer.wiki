@@ -55,5 +55,6 @@ In stage 2, the dynamics are similar to stage 1, but now merchants appear, allow
 Finally, in stage 3, you'll have to find the key that unlocks the boss room, where the fearsome 'Phantom Vampire Bat' awaits.
 ![33](https://github.com/Balar05/Vampire_Killer/assets/160219521/9174554a-9550-4826-b38d-7c6e70abcbf1)
 
+***
 
-### _Return [Up]() or [Home](https://github.com/Balar05/Vampire_Killer/wiki)._
+> Return [up](https://github.com/Balar05/Vampire_Killer/wiki).
