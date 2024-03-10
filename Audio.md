@@ -12,8 +12,8 @@
 
 | Sound Effect  | Event that fire them? |
 | ---------------- | :---: |
-| Fall | When the player falls from a high place, the sound is triggered. |
-| Block Breaking | When the player destroys a wall, the sound is triggered. |
+| Fall | <img src="https://github.com/Balar05/Vampire_Killer/assets/160219521/a4da9f7b-6bc5-43e1-af06-a99afa1e0178" width=75% height=75%>When the player falls from a high place, the sound is triggered. |
+| Block Breaking | <img src="https://github.com/Balar05/Vampire_Killer/assets/160219521/b207a19d-8b7e-4689-9773-7e3c7f1fca2c" width=75% height=75%> <img src="https://github.com/Balar05/Vampire_Killer/assets/160219521/12d63ce0-a8d9-402c-a2ba-926abf13d92b" width=75% height=75%> When the player destroys a wall, the sound is triggered. |
 | Game Over | When the player dies and has no more lives left, the sound is triggered. |
 | Player Miss | When the player dies and still has lives remaining, the sound is triggered. |
 | Hit | When the player hits an enemy/object/candle, the sound is triggered. |
