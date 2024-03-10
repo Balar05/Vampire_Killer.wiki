@@ -24,7 +24,7 @@ Arnau Balasch
 ## Team Photo
 ![Team Photo](https://github.com/Balar05/Vampire_Killer/assets/160216430/b3e01e5a-d34a-4e3b-8247-ccb6832a2fe1)
 
-## Sections Index
+## Sections index
 1. [Home](https://github.com/Balar05/Vampire_Killer/wiki)
 2. [General analysis](https://github.com/Balar05/Vampire_Killer/wiki/General-analysis)
 3. [Design](https://github.com/Balar05/Vampire_Killer/wiki/Design)
