@@ -8,6 +8,8 @@ Then we will appear at Stage 0 and ready to start the game.
 
 ## HUD analysis
 
+![HUD Analysis](https://github.com/Balar05/Vampire_Killer/assets/160216430/2249a21d-e46d-4148-8404-5ba2b4ec3e57)
+
 ## UI sprite sheet
 
 Check the user interface sprite sheet [here](https://github.com/Balar05/Vampire_Killer/tree/main/Sprites/UI).
