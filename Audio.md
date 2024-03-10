@@ -16,12 +16,12 @@
 | Block Breaking | <img src="https://github.com/Balar05/Vampire_Killer/assets/160219521/b207a19d-8b7e-4689-9773-7e3c7f1fca2c" width=30% height=30%> <img src="https://github.com/Balar05/Vampire_Killer/assets/160219521/12d63ce0-a8d9-402c-a2ba-926abf13d92b" width=30% height=30%>|When the player destroys a wall, the sound is triggered. |
 | Game Over | <img src="https://github.com/Balar05/Vampire_Killer/assets/160219521/53e5f58e-b962-46dd-bb27-de730dd9c07e" width=30% height=30%> <img src="https://github.com/Balar05/Vampire_Killer/assets/160219521/1459b7f5-253d-44a8-9a41-f2e4558e92dc" width=30% height=30%>| When the player dies and has no more lives left, the sound is triggered. |
 | Player Miss | <img src="https://github.com/Balar05/Vampire_Killer/assets/160219521/53e5f58e-b962-46dd-bb27-de730dd9c07e" width=30% height=30%> <img src="https://github.com/Balar05/Vampire_Killer/assets/160219521/bfc13f9d-5956-46ac-8b36-1b143f828cb8" width=30% height=30%>| When the player dies and still has lives remaining, the sound is triggered. |
-| Hit | When the player hits an enemy/object/candle, the sound is triggered. |
-| Key Obtained | When the player opens a chest, the sound is triggered. |
-| Pause | When the player presses F1 to pause, the sound is triggered. |
-| Chest | When the player opens a chest, the sound is triggered. |
-| Whipe | When the player attacks with the whip and misses, the sound is triggered. |
-| Got Damaged | When the player takes damage, the sound is triggered. |
+| Hit | <img src="https://github.com/Balar05/Vampire_Killer/assets/160219521/200730fa-0574-4fab-952b-c4892341067b" width=30% height=30%> <img src="https://github.com/Balar05/Vampire_Killer/assets/160219521/d341a414-cc42-4089-8fc8-4c574dacd44b" width=30% height=30%>| When the player hits an enemy/object/candle, the sound is triggered. |
+| Key Obtained | <img src="https://github.com/Balar05/Vampire_Killer/assets/160219521/8debc2f1-b3ac-4ed7-823d-3a97d01a67c9" width=30% height=30%> <img src="https://github.com/Balar05/Vampire_Killer/assets/160219521/e48a5659-fd0a-4ea6-926b-6973991cfe62" width=30% height=30%>| When the player picks up a key, the sound is triggered. |
+| Pause | <img src="https://github.com/Balar05/Vampire_Killer/assets/160219521/92d3f72c-a95b-485f-b105-337fd26752ba" width=30% height=30%> | When the player presses F1 to pause, the sound is triggered. |
+| Chest | <img src="https://github.com/Balar05/Vampire_Killer/assets/160219521/f64b2fea-e039-4843-bc86-0143786ace25" width=30% height=30%> | When the player opens a chest, the sound is triggered. |
+| Whipe | <img src="https://github.com/Balar05/Vampire_Killer/assets/160219521/3afc8bf5-0094-4901-a75c-4261efe74116" width=30% height=30%> | When the player attacks with the whip and misses, the sound is triggered. |
+| Got Damaged | <img src="https://github.com/Balar05/Vampire_Killer/assets/160219521/7227bd56-967f-40a7-b643-dd4faa789ec6" width=30% height=30%> | When the player takes damage, the sound is triggered. |
 | Trade(Not Found) | It activates when the player receives a trade offer from the merchant |
 | Trade Denied(Not Found) | It activates when you reject it or don't have enough hearts to trade with the merchant. |
 | Fish Man 1(Not Found) | When a fish man emerges from the water, the sound is triggered. |
