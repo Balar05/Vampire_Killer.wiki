@@ -10,5 +10,23 @@
 
 # List of sound effects
 
-| Sound Effect  | Enemie | Event that fire them |
-| ---------------- | ---------------- | :---: |
+| Sound Effect  | Event that fire them? |
+| ---------------- | :---: |
+| Fall | When the player falls from a high place, the sound is triggered. |
+| Block Breaking | When the player destroys a wall, the sound is triggered. |
+| Game Over | When the player dies and has no more lives left, the sound is triggered. |
+| Player Miss | When the player dies and still has lives remaining, the sound is triggered. |
+| Hit | When the player hits an enemy/object/candle, the sound is triggered. |
+| Key Obtained | When the player opens a chest, the sound is triggered. |
+| Pause | When the player presses F1 to pause, the sound is triggered. |
+| Chest | When the player opens a chest, the sound is triggered. |
+| Whipe | When the player attacks with the whip and misses, the sound is triggered. |
+| Got Damaged | When the player takes damage, the sound is triggered. |
+| Trade(Not Found) | It activates when the player receives a trade offer from the merchant |
+| Trade Denied(Not Found) | It activates when you reject it or don't have enough hearts to trade with the merchant. |
+| Fish Man 1(Not Found) | When a fish man emerges from the water, the sound is triggered. |
+| Fish Man 2(Not Found) | When a fish man returns to the water, the sound is triggered. |
+| Entering the Castle | It activates when the player enters the castle. |
+| Next Stage | It activates when the player opens the door to proceed to the next stage. |
+
+
