@@ -39,18 +39,19 @@ You can check all the sprites [here](https://github.com/Balar05/Vampire_Killer/t
 ## Level art
 The art of the levels of Vampire Killer is characterized by a pixelated design typical of retro video games. Architectural and decorative elements, such as brick walls, windows, and stairs, are depicted with minimal details due to the limited resolution. The color palette is simple, using basic tones to differentiate the game elements.
 
-## First level - Level 1: Entrance
+## Stage 0
 The game begins in the castle courtyard at night, with flames illuminating the path (stage 0). 
 ![00](https://github.com/Balar05/Vampire_Killer/assets/160219521/a4e1f500-5160-42d9-a8b6-adb5b5dd1eca)
 
-
-After entering the castle (stage 1), the player must search for the key on the first and second floors to unlock the next door and progress to the next phase. Meanwhile, they will have to battle against leopards, zombies, and bats, in addition to obtaining items to strengthen themselves and face the final boss.
+## Stage 1
+### Level 1
+After entering the castle (level 1), the player must search for the key on the first and second floors to unlock the next door and progress to the next phase. Meanwhile, they will have to battle against leopards, zombies, and bats, in addition to obtaining items to strengthen themselves and face the final boss.
 ![11](https://github.com/Balar05/Vampire_Killer/assets/160219521/9673be1e-dbaa-4c0f-894c-1f250dcef006)
 
-
-In stage 2, the dynamics are similar to stage 1, but now merchants appear, allowing the player to buy items, and new enemies are introduced: the 'fish mans'.                                                                                                                                                     
+### Level 2
+In level 2, the dynamics are similar to level 1, but now merchants appear, allowing the player to buy items, and new enemies are introduced: the 'fish mans'.                                                                                                                                                     
 ![22](https://github.com/Balar05/Vampire_Killer/assets/160219521/8d6e9763-7d42-46de-9ae7-67f46998aba8)
 
-
-Finally, in stage 3, you'll have to find the key that unlocks the boss room, where the fearsome 'Phantom Vampire Bat' awaits.
+### Level 3
+Finally, in level 3, you'll have to find the key that unlocks the boss room, where the fearsome 'Phantom Vampire Bat' awaits.
 ![33](https://github.com/Balar05/Vampire_Killer/assets/160219521/9174554a-9550-4826-b38d-7c6e70abcbf1)
