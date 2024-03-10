@@ -15,20 +15,20 @@ Similar games:
 
 * Ghouls ‘n Ghosts.
 
+![ss_70fe999790d1b7e7eb2ca798dca8bd01b3029c8e 1920x1080](https://github.com/Balar05/Vampire_Killer/assets/160216430/515ca313-2c55-4cc4-8121-fc539f47b71e)
+
 > *Ghouls 'n Ghosts* is a classic action platformer video game developed by Capcom. It was first released as an arcade game in 1988 and later ported to various home gaming platforms.
 
 > In *Ghouls 'n Ghosts*, players take on the role of a knight named Arthur, who embarks on a quest to rescue Princess Prin Prin from the clutches of demons and other supernatural creatures. The game is known for its challenging gameplay, requiring precise platforming skills and quick reflexes to navigate through levels filled with enemies, traps, and environmental hazards.
 
-![ss_70fe999790d1b7e7eb2ca798dca8bd01b3029c8e 1920x1080](https://github.com/Balar05/Vampire_Killer/assets/160216430/515ca313-2c55-4cc4-8121-fc539f47b71e)
 
 * Metroid 
+
+![fceux-2-2-2_045](https://github.com/Balar05/Vampire_Killer/assets/160216430/38b37fb5-66f1-4411-a09d-203593ce6fb8)
 
 > The first Metroid video game, simply titled *Metroid*, was developed by Nintendo Research & Development 1 and published by Nintendo. It was released for the Nintendo Entertainment System (NES) in Japan on August 6, 1986, and later in North America and Europe in 1987.
 
 > In *Metroid*, players take on the role of the bounty hunter Samus Aran, who is tasked with infiltrating the planet Zebes to stop the Space Pirates from exploiting the parasitic Metroid creatures for their nefarious purposes. The game is a side-scrolling action-adventure platformer, featuring exploration, combat, and puzzle-solving elements.
-
-![fceux-2-2-2_045](https://github.com/Balar05/Vampire_Killer/assets/160216430/38b37fb5-66f1-4411-a09d-203593ce6fb8)
-
 
 ## Technical profile
 
