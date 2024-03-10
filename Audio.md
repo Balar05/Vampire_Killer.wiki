@@ -5,6 +5,8 @@ For obtaining audio and sound effects, we have relied on two main methods: the u
 **Direct recording from the game**: To capture the essence and authenticity of the game, we have also chosen to record audio and sound effects directly from the game. This method has allowed us to obtain audio that we couldn't find on websites. To achieve this, we have used the [OBS](https://obsproject.com/es/download) recording tool, which has enabled us to capture the in-game sound effects, ensuring that the audio quality is the best possible and similar to the original game.
 
 # Game Music
+## General Music Folder
+Click [here](https://github.com/Balar05/Vampire_Killer/tree/main/Audio/Level%201) to check the entire music folder.
 
 | Level  | Music | Image of when it starts |
 | ---------------- | ---------------- | :---: |
@@ -15,6 +17,8 @@ For obtaining audio and sound effects, we have relied on two main methods: the u
 | Ending   | [Ending Theme](https://github.com/Balar05/Vampire_Killer/blob/main/Audio/Level%201/Ending.ogg)  | <img src="https://github.com/Balar05/Vampire_Killer/assets/160219521/51da92c7-d8f1-47c8-9e5c-9ef1b501138a" width=75% height=75%> |
 
 # List of sound effects
+## General Sounds Effects Folder
+Click [here](https://github.com/Balar05/Vampire_Killer/tree/main/Audio/Sound%20Effects) to check the entire sound effects folder.
 
 | Sound Effect  | Picture | Event that fire them? |
 | ---------------- | :---: | :---: |
