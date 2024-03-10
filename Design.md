@@ -23,7 +23,8 @@ It was said that the count’s forces enhance every resurrection, yet Simon held
 |---|---|
 | Flying holy water left | Left arrow while jumping |
 | Flying holy water right | Right arrow while jumping |
-| Pause| F1 |
+| Pause| F1 | |
+| Show map (map required) | |
 
 
 ***
