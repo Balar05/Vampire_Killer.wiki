@@ -4,9 +4,10 @@ For obtaining audio and sound effects, we have relied on **two main methods**: t
 
 **Direct recording from the game**: To capture the essence and authenticity of the game, we have also chosen to record audio and sound effects directly from the game. This method has allowed us to obtain audio that we couldn't find on websites. To achieve this, we have used the [OBS](https://obsproject.com/es/download) recording tool, which has enabled us to capture the in-game sound effects, ensuring that the audio quality is the best possible and similar to the original game.
 
-# Game Music
-## General Music Folder
+# General Music Folder
 Click [here](https://github.com/Balar05/Vampire_Killer/tree/main/Audio/Level%201) to check the entire music folder.
+
+# Game Music
 
 | Level  | Music | Image of when it starts |
 | ---------------- | ---------------- | :---: |
@@ -16,9 +17,10 @@ Click [here](https://github.com/Balar05/Vampire_Killer/tree/main/Audio/Level%201
 | Level 1 - Boss  | [Poison Mind](https://github.com/Balar05/Vampire_Killer/blob/main/Audio/Level%201/Poison%20Mind%20-%20Level%201%20Boss.ogg)  | <img src="https://github.com/Balar05/Vampire_Killer/assets/160219521/0ef80d6a-e2a0-4aec-b5a9-afbdda329d90" width=75% height=75%> |
 | Ending   | [Ending Theme](https://github.com/Balar05/Vampire_Killer/blob/main/Audio/Level%201/Ending.ogg)  | <img src="https://github.com/Balar05/Vampire_Killer/assets/160219521/51da92c7-d8f1-47c8-9e5c-9ef1b501138a" width=75% height=75%> |
 
-# List of sound effects
-## General Sounds Effects Folder
+# General Sounds Effects Folder
 Click [here](https://github.com/Balar05/Vampire_Killer/tree/main/Audio/Sound%20Effects) to check the entire sound effects folder.
+
+# List of sound effects
 
 | Sound Effect  | Picture | Event that fire them? |
 | ---------------- | :---: | :---: |
