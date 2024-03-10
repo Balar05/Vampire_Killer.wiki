@@ -4,4 +4,4 @@
 4. [User interface](https://github.com/Balar05/Vampire_Killer/wiki/UI)
 5. [Audio](https://github.com/Balar05/Vampire_Killer/wiki/Audio)
 6. [Art](https://github.com/Balar05/Vampire_Killer/wiki/Art)
-7. [References](
+7. [References](https://github.com/Balar05/Vampire_Killer/wiki/References)
