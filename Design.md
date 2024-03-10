@@ -45,6 +45,55 @@ It was said that the count’s forces enhance every resurrection, yet Simon held
 | --- | --- | --- | ---|
 | | Old Crone | Each merchant will behave differently after being whipped a certain amount of times. After being struck, they may offer Simon something to sell or increase/decrease his current amount of Hearts. Their prices will decrease if the player has acquired a White Bible and increase if they have a Black Bible. They will disappear after being struck eight times or if Simon uses the Gold Cross when one's on the screen. | 8 hits |
 
+## Level analysis
+
+### Stage 0
+
+#### First screen
+
+* Difficulty: 0
+* Items: None
+* Power-ups: 2 hearts inside the flames
+* Enemies: None
+* Scenery: 2 hittable flames
+* Events and actions that fire them: None
+* Collision layout:
+
+![L0_P1](https://github.com/Balar05/Vampire_Killer/assets/160216430/e2d08a80-df26-4cc5-9bbd-28e0689127cb)
+
+#### Second screen
+
+* Difficulty: 0
+* Items: None
+* Power-ups: 2 big hearts inside the flames
+* Enemies: None
+* Scenery: 2 hittable flames
+* Events and actions that fire them: None
+* Collision layout:
+
+![L0_P2](https://github.com/Balar05/Vampire_Killer/assets/160216430/fd67087d-5aba-4fd2-81f1-dda84fae0bcd)
+
+#### Third screen
+
+* Difficulty: 0
+* Items: 1 morningstar
+* Power-ups: 0
+* Enemies: None
+* Scenery: 1 hittable flame, 1 door
+* Events and actions that fire them: None
+* Collision layout:
+
+![L0_P3](https://github.com/Balar05/Vampire_Killer/assets/160216430/af0461e3-9073-47aa-9e88-388b63cf5493)
+
+### Stage 1
+
+#### Level 1
+
+[Imatge]
+
+### First boss
+
+[Imatge]
 
 ## Controls
 
