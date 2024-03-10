@@ -55,13 +55,13 @@ We have a life bar that shows us how many hit points we have left. We also have 
 |![zomb](https://github.com/Balar05/Vampire_Killer/assets/160216430/a50307e4-3c41-4492-97db-9b304fa39dab)| Zombie| Zombies walk at a brisk pace in a straight line along the floor. They will knock their opponent back if they hit them. The Zombies spawn at either edge of the screen and from beyond walls. Maximum 2 at a time. They drop and continue in the same direction if they meet an edge of a platform. If they reach a wall while it is visible, they'll switch direction; otherwise, they'll pass off the edge of the screen. | Heart, money bag, big heart, none (random). | 100 points | 1 hit | 1 hit|
 |![gifmaker_me_2](https://github.com/Balar05/Vampire_Killer/assets/160216430/0cbed3a2-9408-4177-b017-29b3593828a4)| Black leopard | When you come within a certain distance of this enemy, he charges you.He's very fast, so make sure you strike your Whip before he strikes you. | - | 200 points | 1 hit | 2 hits |
 |![gifmaker_me](https://github.com/Balar05/Vampire_Killer/assets/160216430/07caae26-4d32-4d73-b683-3d205fd665c3)| Bat | As a lesser enemy, bats usually hang down from ceilings until a hero comes near. Once close enough, they'll swoop down and fly at them. Other bats will fly from off the side of the screen and travel in a relatively straight path, moving up and down slightly as they go. On rare occasions, they will fly in from an open window. There can be maximum one bat at a time. | Heart, big heart, | 100 points | 1 hit | 2 hits |
-| | Phantom Vampire Bat | It flies around the room and swoops down at Simon every once in a while. It can also spew fireballs. | Crystal | 2000 points | 15 hits | 1 hit |
+|![gifmaker_me_4](https://github.com/Balar05/Vampire_Killer/assets/160216430/1f669907-01d7-4341-b8dc-0ae940b0a781)| Phantom Vampire Bat | It flies around the room and swoops down at Simon every once in a while. It can also spew fireballs. | Crystal | 2000 points | 15 hits | 1 hit |
 
 ### Non-playable characters
 
 | Sprites | Name | Description | Hit points|
 | --- | --- | --- | ---|
-| | Old Crone | Each merchant will behave differently after being whipped a certain amount of times. After being struck, they may offer Simon something to sell or increase/decrease his current amount of Hearts. Their prices will decrease if the player has acquired a White Bible and increase if they have a Black Bible. They will disappear after being struck eight times or if Simon uses the Gold Cross when one's on the screen. | 8 hits |
+|![gifmaker_me_3](https://github.com/Balar05/Vampire_Killer/assets/160216430/de6299ea-5b2d-4068-b256-c936df196dad)| Old Crone | Each merchant will behave differently after being whipped a certain amount of times. After being struck, they may offer Simon something to sell or increase/decrease his current amount of Hearts. Their prices will decrease if the player has acquired a White Bible and increase if they have a Black Bible. They will disappear after being struck eight times or if Simon uses the Gold Cross when one's on the screen. | 8 hits |
 
 ## Level analysis
 
