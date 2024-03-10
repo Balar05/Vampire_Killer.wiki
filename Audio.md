@@ -2,6 +2,8 @@ For obtaining audio and sound effects, we have relied on **two main methods**: t
 
 **Websites**: There are numerous websites that offer a wide variety of audio and sound effects. These websites typically have a user-friendly interface that allows for quick and efficient searching and downloading of audio files.
 
+We have extracted the music from [here](https://downloads.khinsider.com/game-soundtracks/album/vampire-killer-msx2)
+
 **Direct recording from the game**: To capture the essence and authenticity of the game, we have also chosen to record audio and sound effects directly from the game. This method has allowed us to obtain audio that we couldn't find on websites. To achieve this, we have used the [OBS](https://obsproject.com/es/download) recording tool, which has enabled us to capture the in-game sound effects, ensuring that the audio quality is the best possible and similar to the original game.
 
 The websites we have used to convert the sounds to WAV and OGG formats are the following:
