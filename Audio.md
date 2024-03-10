@@ -26,5 +26,5 @@
 | Trade Denied(Not Found) |  <img src="https://github.com/Balar05/Vampire_Killer/assets/160219521/9ae50d2f-9bbd-48e6-a90a-2cd99e855014" width=50% height=50%> | It activates when you reject it or don't have enough hearts to trade with the merchant. |
 | Fish Man 1(Not Found) | <img src="https://github.com/Balar05/Vampire_Killer/assets/160219521/59181795-2224-49f3-87f8-5695540b70f0" width=50% height=50%> | When a fish man emerges from the water, the sound is triggered. |
 | Fish Man 2(Not Found) | <img src="https://github.com/Balar05/Vampire_Killer/assets/160219521/59181795-2224-49f3-87f8-5695540b70f0" width=50% height=50%> | When a fish man returns to the water, the sound is triggered. |
-| Entering the Castle | It activates when the player enters the castle. |
-| Next Stage | It activates when the player opens the door to proceed to the next stage. |
+| Entering the Castle | <img src="https://github.com/Balar05/Vampire_Killer/assets/160219521/4b5d4cd0-ab28-431a-b533-0bd8843a40ec" width=50% height=50%> | It activates when the player enters the castle. |
+| Next Stage | <img src="https://github.com/Balar05/Vampire_Killer/assets/160219521/91b816df-0149-4af9-bb23-4922c701c199" width=50% height=50%> | It activates when the player opens the door to proceed to the next stage. |
