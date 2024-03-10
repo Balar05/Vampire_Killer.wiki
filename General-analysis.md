@@ -1,6 +1,6 @@
 ## Information
 
-Genre: Metroidvania
+Genre: Metroidvania.
 Similar games: 
 * Castlevania saga (specially Castlevania)
 * Ghouls ‘n Ghosts
