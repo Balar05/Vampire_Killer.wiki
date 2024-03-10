@@ -34,4 +34,4 @@ Arnau Balasch
 7. [References](https://github.com/Balar05/Vampire_Killer/wiki/References)
 
 ***
-> Return [up]().
+> Return [up](https://github.com/Balar05/Vampire_Killer/wiki).
