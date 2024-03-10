@@ -20,6 +20,7 @@ Similar games:
 * ROM: 48 KB
 * RAM: 128 KB
 * Sound chip: Yamaha YM2149 (PSG)
+> The Yamaha YM2149, also known as the Programmable Sound Generator (PSG), is a sound chip developed by Yamaha. It was commonly used in various home computers and arcade machines during the 1980s. The YM2149 is essentially an improved version of the General Instrument AY-3-8910 sound chip, offering similar functionality but with some enhancements.
 * Resolutions: 515x212 (16 colors) and 256x212 (256 colors)
 * More sprites: 32, 16 colors, 8 maximum per horizontal line
 
