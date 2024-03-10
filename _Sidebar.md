@@ -1,7 +1,7 @@
-1. [Home](https://github.com/Balar05/Vampire_Killer/wiki)
-2. [General analysis](https://github.com/Balar05/Vampire_Killer/wiki/2.-General-analysis)
-3. [Design](https://github.com/Balar05/Vampire_Killer/wiki/3.-Design)
-4. [User interface](https://github.com/Balar05/Vampire_Killer/wiki/4.-UI)
-5. [Audio](https://github.com/Balar05/Vampire_Killer/wiki/5.-Audio)
-6. [Art](https://github.com/Balar05/Vampire_Killer/wiki/6.-Art)
-7. [References](https://github.com/Balar05/Vampire_Killer/wiki/7.-References)
+1. [Home](
+2. [General analysis](
+3. [Design](
+4. [User interface](
+5. [Audio](
+6. [Art](
+7. [References](
