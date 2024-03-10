@@ -237,4 +237,4 @@ Difficulty: 2
 | Pause| F1 | |
 | Show map (map required) | F2 |
 
-> Go [up](https://github.com/Balar05/Vampire_Killer/wiki/Design).
+> Return [up](https://github.com/Balar05/Vampire_Killer/wiki/Design).
