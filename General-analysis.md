@@ -27,6 +27,8 @@ Similar games:
 ## History of the game
 
 * Original console: MSX2
+> The MSX2 is a home computer standard that was introduced in 1985 by Microsoft, with hardware designed by ASCII Corporation. It was the successor to the original MSX standard and aimed to improve upon its capabilities.
+
 ![MSX2](https://github.com/Balar05/Vampire_Killer/assets/160216430/f0b3b698-41e1-4bb0-bc25-98a621f34ab8)
 * Developer: Konami
 * Designer and producer: Akihiko Nagata
