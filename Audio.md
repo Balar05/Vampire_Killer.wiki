@@ -5,6 +5,7 @@ For obtaining audio and sound effects, we have relied on **two main methods**: t
 **Direct recording from the game**: To capture the essence and authenticity of the game, we have also chosen to record audio and sound effects directly from the game. This method has allowed us to obtain audio that we couldn't find on websites. To achieve this, we have used the [OBS](https://obsproject.com/es/download) recording tool, which has enabled us to capture the in-game sound effects, ensuring that the audio quality is the best possible and similar to the original game.
 
 The websites we have used to convert the sounds to WAV and OGG formats are the following:
+
 [MP3 to OGG](https://audio.online-convert.com/es/convertir-a-ogg)
 
 [MP3 to WAV](https://convertio.co/es/mp3-wav/)
